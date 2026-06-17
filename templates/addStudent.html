@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask CRUD</title>
+    <style>
+        body {
+    background: linear-gradient(120deg, #dbeafe, #f0f9ff);
+    font-family: Arial;
+    }
+    form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+        #add_student{
+        display:flex;
+        flex-direction:column;
+        font-size:20px;
+        font-family:Aerial;
+        font-style:italic;
+        font-weight:bold;
+        }
+        button{
+             margin-top:15px;
+             padding:8px;
+           }
+        form{
+        display:flex;
+        flex-direction:column;
+        height:200px;
+        width:200px;
+        align-items:center;
+        justify-content:center;
+        margin-left:100px
+        gap:10px;
+        }
+        body{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+         height:100vh;
+            margin:0;
+        }
+        input{
+        width:250px;
+        padding:10px;
+        font-size:16px;
+        }
+    </style>
+</head>
+<body>
+ <h1>Student Management System </h1>
+<div id="add_student">
+    <h2>Student details : </h2>
+    <form action="/addStudent" method="POST">
+
+    <label>Student Name</label>
+    <input type="text" name="student_name">
+
+    <label>Student Age</label>
+    <input type="number" name="student_age" min="5">
+
+    <label>Student Department</label>
+    <input type="text" name="student_department">
+
+    <button type="submit" >Add Student</button>
+
+</form>
+</div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>index</title>
+    <style>
+        body {
+    background: linear-gradient(120deg, #dbeafe, #f0f9ff);
+    font-family: Arial;
+}
+        .container {
+    display: grid;
+    place-content: center;
+    min-height: 100vh;
+    gap: 20px;
+    }
+    form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+    header {
+    font-weight: bold;
+    font-size: 30px;
+    display: block;
+    }
+
+    form {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 20px;
+    justify-content: center;
+    }
+
+    button{
+    font-weight:bold;
+    font-size:20px;
+    border-radius:10px;
+    border:3px solid black;
+    color:red;
+     }
+
+    </style>
+</head>
+<body>
+<div class="container">
+  <header>Student Management System</header>
+        <form action="/choice" method="post" >
+            <button value="addStudent" name="choice">ADD STUDENT</button>
+            <button value="editStudent" name="choice">EDIT STUDENT</button>
+            <button value="viewStudent" name="choice">VIEW STUDENT</button>
+            <button value="deleteStudent" name="choice">DELETE STUDENT</button>
+        </form>
+</div>
+</body>
+</html>

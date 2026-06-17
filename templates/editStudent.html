@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>editStudent</title>
+    <style>
+        body {
+    background: linear-gradient(120deg, #dbeafe, #f0f9ff);
+    font-family: Arial;
+}
+    form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+    body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial;
+    }
+
+    h2 {
+    margin-bottom: 20px;
+    }
+
+    form {
+    display: flex;
+    flex-direction: column;   /* ⭐ KEY FIX */
+    gap: 15px;
+    width: 300px;
+    }
+
+    label {
+    font-weight: bold;
+    }
+
+    input {
+    padding: 5px;
+    font-size: 14px;
+    }
+
+    button {
+    padding: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    }
+
+    header {
+    font-size:30px;
+    font-weight:bold;
+        }
+    </style>
+</head>
+<body>
+    <header>Student Management System </header>
+<div id="edit_student">
+    <h2>Edit Student details : </h2>
+    <form action="/edit_students" method="POST">
+
+    <label>Student Name</label>
+    <input type="text" name="student_name">
+
+    <label>Student Age</label>
+    <input type="number" name="student_age" min="5">
+
+    <label>Student Department</label>
+    <input type="text" name="student_department">
+    <label>Enter Student ID</label>
+        <input type="text" name="id" required>
+    <button type="submit" >Edit Student</button>
+
+</form>
+</body>
+</html>
